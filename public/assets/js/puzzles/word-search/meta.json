@@ -1,0 +1,136 @@
+{
+  "_doc": {
+    "purpose": "Word Search plugin schema and difficulty presets."
+  },
+  "id": "word-search",
+  "name": "Word Search",
+  "category": "Words",
+  "tier": 1,
+  "description": "Place themed words inside a printable shaped letter grid.",
+  "settings": [
+    {
+      "key": "gridSize",
+      "label": "Grid size",
+      "type": "number",
+      "default": 14,
+      "min": 8,
+      "max": 24,
+      "step": 1,
+      "group": "Basics"
+    },
+    {
+      "key": "shape",
+      "label": "Shape",
+      "type": "shape",
+      "default": "rectangle",
+      "options": ["rectangle", "circle", "heart", "star", "diamond", "triangle", "hexagon", "cross"],
+      "group": "Shape"
+    },
+    {
+      "key": "directionCount",
+      "label": "Direction families",
+      "type": "select",
+      "default": "4",
+      "options": [
+        {"value": "2", "label": "2: horizontal and vertical"},
+        {"value": "4", "label": "4: add diagonals"},
+        {"value": "8", "label": "8: all directions"}
+      ],
+      "group": "Difficulty"
+    },
+    {
+      "key": "backwards",
+      "label": "Allow backwards words",
+      "type": "toggle",
+      "default": true,
+      "group": "Difficulty"
+    },
+    {
+      "key": "allowOverlap",
+      "label": "Allow words to overlap",
+      "type": "toggle",
+      "default": true,
+      "group": "Difficulty"
+    },
+    {
+      "key": "wordList",
+      "label": "Bundled word list",
+      "type": "select",
+      "default": "animals",
+      "options": ["animals", "nature", "space"],
+      "resolve": {
+        "into": "resolvedWords",
+        "from": "word-lists/{value}.json#words"
+      },
+      "group": "Content"
+    },
+    {
+      "key": "wordCount",
+      "label": "Word count",
+      "type": "number",
+      "default": 12,
+      "min": 4,
+      "max": 30,
+      "step": 1,
+      "group": "Content"
+    },
+    {
+      "key": "hiddenMessage",
+      "label": "Hidden message",
+      "type": "text",
+      "default": "",
+      "help": "Letters fill unused cells before random filler letters.",
+      "group": "Content"
+    },
+    {
+      "key": "fillerAlphabet",
+      "label": "Filler letters",
+      "type": "text",
+      "default": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "group": "Advanced"
+    },
+    {
+      "key": "fontScale",
+      "label": "Letter scale",
+      "type": "number",
+      "default": 1,
+      "min": 0.75,
+      "max": 1.5,
+      "step": 0.05,
+      "group": "Style"
+    },
+    {
+      "key": "largePrint",
+      "label": "Large print",
+      "type": "toggle",
+      "default": false,
+      "group": "Style"
+    }
+  ],
+  "difficulties": {
+    "easy": {
+      "gridSize": 10,
+      "wordCount": 7,
+      "directionCount": "2",
+      "backwards": false
+    },
+    "medium": {
+      "gridSize": 14,
+      "wordCount": 12,
+      "directionCount": "4",
+      "backwards": true
+    },
+    "hard": {
+      "gridSize": 18,
+      "wordCount": 18,
+      "directionCount": "8",
+      "backwards": true
+    },
+    "expert": {
+      "gridSize": 22,
+      "wordCount": 24,
+      "directionCount": "8",
+      "backwards": true
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "_doc": {
+    "purpose": "English interface strings for future translation support."
+  },
+  "app": {
+    "name": "PuzzleForge",
+    "loading": "Loading…",
+    "generating": "Generating…",
+    "error": "Something went wrong."
+  },
+  "actions": {
+    "regenerate": "Regenerate",
+    "showSolution": "Show solution",
+    "lockSeed": "Lock seed",
+    "settings": "Settings",
+    "puzzles": "Puzzles"
+  },
+  "difficulty": {
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard",
+    "expert": "Expert",
+    "custom": "Custom"
+  }
+}

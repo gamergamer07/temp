@@ -1,0 +1,98 @@
+{
+  "_doc": {
+    "purpose": "Sudoku plugin schema and difficulty presets."
+  },
+  "id": "sudoku",
+  "name": "Sudoku",
+  "category": "Logic",
+  "tier": 1,
+  "description": "Generate uniquely solvable standard or diagonal Sudoku grids.",
+  "settings": [
+    {
+      "key": "size",
+      "label": "Grid size",
+      "type": "select",
+      "default": "9",
+      "options": [
+        {"value": "4", "label": "4 × 4"},
+        {"value": "6", "label": "6 × 6"},
+        {"value": "9", "label": "9 × 9"},
+        {"value": "12", "label": "12 × 12"}
+      ],
+      "group": "Basics"
+    },
+    {
+      "key": "givensRatio",
+      "label": "Given-cell ratio",
+      "type": "number",
+      "default": 0.55,
+      "min": 0.35,
+      "max": 0.8,
+      "step": 0.01,
+      "group": "Difficulty"
+    },
+    {
+      "key": "givensCount",
+      "label": "Exact givens",
+      "type": "number",
+      "default": 0,
+      "min": 0,
+      "max": 144,
+      "step": 1,
+      "help": "Use 0 to derive the target from the difficulty ratio.",
+      "group": "Difficulty"
+    },
+    {
+      "key": "symmetry",
+      "label": "Rotational clue symmetry",
+      "type": "toggle",
+      "default": true,
+      "group": "Style"
+    },
+    {
+      "key": "xDiagonal",
+      "label": "Sudoku X diagonals",
+      "type": "toggle",
+      "default": false,
+      "group": "Advanced"
+    },
+    {
+      "key": "symbolStyle",
+      "label": "Symbols",
+      "type": "select",
+      "default": "digits",
+      "options": ["digits", "letters", "custom"],
+      "group": "Style"
+    },
+    {
+      "key": "customSymbols",
+      "label": "Custom symbols",
+      "type": "text",
+      "default": "",
+      "showIf": {"symbolStyle": "custom"},
+      "help": "Enter one distinct non-space character per cell value.",
+      "group": "Style"
+    },
+    {
+      "key": "largePrint",
+      "label": "Large print",
+      "type": "toggle",
+      "default": false,
+      "group": "Style"
+    }
+  ],
+  "difficulties": {
+    "easy": {
+      "givensRatio": 0.68
+    },
+    "medium": {
+      "givensRatio": 0.56
+    },
+    "hard": {
+      "givensRatio": 0.48
+    },
+    "expert": {
+      "givensRatio": 0.42
+    }
+  }
+}
