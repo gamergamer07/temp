@@ -1,0 +1,70 @@
+/**
+ * Purpose: shared modal overlay and box styles.
+ * Inputs/outputs: modal markup -> centred dialog with backdrop.
+ * Dependencies: tokens.css.
+ */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  background: rgb(0 0 0 / 50%);
+  padding: var(--space-4);
+}
+
+.modal-overlay[hidden] {
+  display: none !important;
+}
+
+.modal-box {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  width: min(32rem, 96vw);
+  padding: var(--space-5);
+}
+
+.modal-box__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-4);
+}
+
+.modal-box__header h2 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.modal-box__header button {
+  min-height: auto;
+  border: none;
+  background: none;
+  font-size: 1.5rem;
+  color: var(--color-muted);
+  cursor: pointer;
+}
+
+.modal-box__body {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.modal-box__status {
+  min-height: 1.2rem;
+  margin-top: var(--space-3);
+  font-size: 0.85rem;
+  color: var(--color-muted);
+}
+
+.btn-primary {
+  background: var(--color-accent);
+  color: var(--color-accent-text);
+  border-color: var(--color-accent);
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  opacity: 0.88;
+}

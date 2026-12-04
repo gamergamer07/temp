@@ -1,0 +1,13 @@
+{
+  "_doc": {
+    "purpose": "Original astronomy vocabulary for puzzle generation.",
+    "licence": "Original compilation for PuzzleForge."
+  },
+  "words": [
+    "ASTEROID", "AURORA", "COMET", "COSMOS", "CRATER", "EARTH",
+    "ECLIPSE", "GALAXY", "GRAVITY", "JUPITER", "LUNAR", "MARS",
+    "MERCURY", "METEOR", "NEBULA", "NEPTUNE", "ORBIT", "PLANET",
+    "PLASMA", "PULSAR", "ROCKET", "SATELLITE", "SATURN", "SOLAR",
+    "STAR", "TELESCOPE", "URANUS", "VENUS", "VOID", "ZENITH"
+  ]
+}

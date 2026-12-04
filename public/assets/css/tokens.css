@@ -1,0 +1,45 @@
+/**
+ * Purpose: define shared colours, spacing, typography and geometry tokens.
+ * Inputs/outputs: CSS custom properties -> all application styles.
+ * Dependencies: none.
+ */
+:root {
+  color-scheme: light;
+  --color-bg: #e9edf2;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f5f7f9;
+  --color-text: #17202a;
+  --color-muted: #5c6977;
+  --color-border: #c7ced6;
+  --color-accent: #2457d6;
+  --color-accent-text: #ffffff;
+  --color-danger: #a12622;
+  --color-focus: #1d67e8;
+  --shadow-page: 0 8px 32px rgb(26 38 54 / 18%);
+  --font-ui: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --radius-sm: 0.3rem;
+  --radius-md: 0.55rem;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --toolbar-height: 3.5rem;
+  --sidebar-width: 15rem;
+  --settings-width: 19rem;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --color-bg: #11161c;
+  --color-surface: #1d252e;
+  --color-surface-muted: #242e39;
+  --color-text: #edf2f7;
+  --color-muted: #aab5c0;
+  --color-border: #3b4855;
+  --color-accent: #7da2ff;
+  --color-accent-text: #101722;
+  --color-danger: #ff918a;
+  --color-focus: #8fb0ff;
+  --shadow-page: 0 8px 32px rgb(0 0 0 / 45%);
+}

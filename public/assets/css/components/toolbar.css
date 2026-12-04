@@ -1,0 +1,39 @@
+/**
+ * Purpose: style the top application toolbar and its controls.
+ * Inputs/outputs: toolbar markup -> horizontal, scrollable action bar.
+ * Dependencies: tokens.css.
+ */
+.toolbar {
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-width: 0;
+  padding: var(--space-2) var(--space-3);
+  overflow-x: auto;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-surface);
+}
+
+.toolbar__brand {
+  margin-right: var(--space-3);
+  font-size: 1.08rem;
+  white-space: nowrap;
+}
+
+.toolbar label {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  white-space: nowrap;
+}
+
+.toolbar select {
+  width: auto;
+  min-width: 7rem;
+}
+
+.toolbar output {
+  min-width: 3.3rem;
+  text-align: center;
+}

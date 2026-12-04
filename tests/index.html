@@ -1,0 +1,33 @@
+<!doctype html>
+<!-- Purpose: dependency-free browser test runner page. -->
+<!-- Inputs/outputs: test modules -> visible pass/fail report. -->
+<!-- Depends on: tests/runner.js and project ES modules. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PuzzleForge tests</title>
+  <style>
+    body {
+      max-width: 60rem;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      font: 16px/1.5 system-ui, sans-serif;
+    }
+    .pass { color: #176b2d; }
+    .fail { color: #9e1b17; }
+    pre {
+      padding: 1rem;
+      overflow: auto;
+      background: #f2f4f6;
+      white-space: pre-wrap;
+    }
+  </style>
+</head>
+<body>
+  <h1>PuzzleForge tests</h1>
+  <p id="summary">Running…</p>
+  <pre id="results" aria-live="polite"></pre>
+  <script type="module" src="./runner.js"></script>
+</body>
+</html>

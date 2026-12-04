@@ -1,0 +1,63 @@
+/**
+ * Purpose: define the application shell and responsive region layout.
+ * Inputs/outputs: application regions -> desktop columns and mobile drawers.
+ * Dependencies: tokens.css and component styles.
+ */
+.app-shell {
+  display: grid;
+  grid-template-rows: var(--toolbar-height) minmax(0, 1fr);
+  height: 100vh;
+}
+
+.app-shell__body {
+  display: grid;
+  grid-template-columns:
+    var(--sidebar-width)
+    minmax(20rem, 1fr)
+    var(--settings-width);
+  min-height: 0;
+}
+
+@media (max-width: 1000px) {
+  .app-shell__body {
+    grid-template-columns:
+      var(--sidebar-width)
+      minmax(20rem, 1fr);
+  }
+
+  .settings-panel {
+    position: fixed;
+    z-index: 20;
+    top: var(--toolbar-height);
+    right: 0;
+    bottom: 0;
+    width: min(var(--settings-width), 92vw);
+    transform: translateX(105%);
+    transition: transform 160ms ease;
+  }
+
+  .settings-panel.is-open {
+    transform: translateX(0);
+  }
+}
+
+@media (max-width: 800px) {
+  .app-shell__body {
+    display: block;
+  }
+
+  .sidebar {
+    position: fixed;
+    z-index: 20;
+    top: var(--toolbar-height);
+    bottom: 0;
+    left: 0;
+    width: min(var(--sidebar-width), 92vw);
+    transform: translateX(-105%);
+    transition: transform 160ms ease;
+  }
+
+  .sidebar.is-open {
+    transform: translateX(0);
+  }
+}

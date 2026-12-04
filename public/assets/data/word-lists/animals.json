@@ -1,0 +1,15 @@
+{
+  "_doc": {
+    "purpose": "Original general animal word list for puzzle generation.",
+    "licence": "Original compilation for PuzzleForge."
+  },
+  "words": [
+    "ALPACA", "BADGER", "BEAVER", "BISON", "CAMEL", "COBRA",
+    "COUGAR", "DOLPHIN", "EAGLE", "FALCON", "FERRET", "FOX",
+    "GECKO", "GIRAFFE", "HERON", "IGUANA", "JAGUAR", "KOALA",
+    "LEMUR", "LEOPARD", "LYNX", "MANTIS", "MARMOT", "MONKEY",
+    "NEWT", "OTTER", "PANDA", "PARROT", "PENGUIN", "PUFFIN",
+    "RABBIT", "RAVEN", "SALMON", "SEAL", "TIGER", "TOUCAN",
+    "TURTLE", "WALRUS", "WOMBAT", "ZEBRA"
+  ]
+}

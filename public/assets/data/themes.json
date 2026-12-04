@@ -1,0 +1,22 @@
+{
+  "_doc": {
+    "purpose": "Print and preview theme definitions.",
+    "warning": "Puzzle meaning must never depend on colour alone."
+  },
+  "themes": [
+    {
+      "id": "print",
+      "name": "Black and White Print",
+      "background": "#ffffff",
+      "foreground": "#000000",
+      "accent": "#000000"
+    },
+    {
+      "id": "soft-preview",
+      "name": "Soft Preview",
+      "background": "#ffffff",
+      "foreground": "#111111",
+      "accent": "#555555"
+    }
+  ]
+}

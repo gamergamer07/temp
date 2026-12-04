@@ -1,0 +1,15 @@
+{
+  "_doc": {
+    "purpose": "Original nature vocabulary for puzzle generation.",
+    "licence": "Original compilation for PuzzleForge."
+  },
+  "words": [
+    "ACORN", "BLOSSOM", "BOULDER", "BROOK", "CANYON", "CEDAR",
+    "CLOUD", "CORAL", "CRYSTAL", "DAWN", "DESERT", "DUNE",
+    "FERN", "FOREST", "FROST", "GLACIER", "GROVE", "ISLAND",
+    "LAKE", "MAPLE", "MARSH", "MEADOW", "MIST", "MOON",
+    "MOSS", "MOUNTAIN", "OCEAN", "ORCHID", "PEBBLE", "PINE",
+    "RAIN", "RIVER", "SHORE", "SKY", "STONE", "STREAM",
+    "SUNSET", "THUNDER", "VALLEY", "WILLOW"
+  ]
+}

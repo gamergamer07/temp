@@ -1,0 +1,51 @@
+{
+  "_doc": {
+    "purpose": "Editable starter trim sizes and conservative preview margins.",
+    "source": "Verify every value against current KDP help before publishing.",
+    "units": "inches"
+  },
+  "sizes": [
+    {
+      "id": "5x8",
+      "label": "5 × 8 in",
+      "width": 5,
+      "height": 8,
+      "defaultMargins": {"top": 0.5, "bottom": 0.5, "inside": 0.5, "outside": 0.375}
+    },
+    {
+      "id": "5.5x8.5",
+      "label": "5.5 × 8.5 in",
+      "width": 5.5,
+      "height": 8.5,
+      "defaultMargins": {"top": 0.5, "bottom": 0.5, "inside": 0.5, "outside": 0.375}
+    },
+    {
+      "id": "6x9",
+      "label": "6 × 9 in",
+      "width": 6,
+      "height": 9,
+      "defaultMargins": {"top": 0.5, "bottom": 0.5, "inside": 0.5, "outside": 0.375}
+    },
+    {
+      "id": "7x10",
+      "label": "7 × 10 in",
+      "width": 7,
+      "height": 10,
+      "defaultMargins": {"top": 0.5, "bottom": 0.5, "inside": 0.5, "outside": 0.375}
+    },
+    {
+      "id": "8x10",
+      "label": "8 × 10 in",
+      "width": 8,
+      "height": 10,
+      "defaultMargins": {"top": 0.5, "bottom": 0.5, "inside": 0.5, "outside": 0.375}
+    },
+    {
+      "id": "8.5x11",
+      "label": "8.5 × 11 in",
+      "width": 8.5,
+      "height": 11,
+      "defaultMargins": {"top": 0.5, "bottom": 0.5, "inside": 0.5, "outside": 0.375}
+    }
+  ]
+}

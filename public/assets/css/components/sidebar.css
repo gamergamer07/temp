@@ -1,0 +1,50 @@
+/**
+ * Purpose: style the searchable puzzle picker.
+ * Inputs/outputs: sidebar markup -> scrollable puzzle navigation.
+ * Dependencies: tokens.css.
+ */
+.sidebar {
+  min-height: 0;
+  padding: var(--space-3);
+  overflow-y: auto;
+  border-right: 1px solid var(--color-border);
+  background: var(--color-surface);
+}
+
+.sidebar__search {
+  display: grid;
+  gap: var(--space-1);
+  margin-bottom: var(--space-3);
+  color: var(--color-muted);
+  font-size: 0.82rem;
+}
+
+.sidebar nav {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.sidebar__puzzle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: left;
+}
+
+.sidebar__puzzle small {
+  color: var(--color-muted);
+}
+
+.sidebar__puzzle.is-selected {
+  border-color: var(--color-accent);
+  background: var(--color-accent);
+  color: var(--color-accent-text);
+}
+
+.sidebar__puzzle.is-selected small {
+  color: inherit;
+}
+
+.sidebar__empty {
+  color: var(--color-muted);
+}

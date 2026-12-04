@@ -1,0 +1,11 @@
+{
+  "_doc": {
+    "purpose": "Bundled original word-list catalogue.",
+    "licence": "Original project lists; users may import their own content."
+  },
+  "lists": [
+    {"id": "animals", "name": "Animals"},
+    {"id": "nature", "name": "Nature"},
+    {"id": "space", "name": "Space"}
+  ]
+}
